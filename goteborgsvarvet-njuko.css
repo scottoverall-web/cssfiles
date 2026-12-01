@@ -1,0 +1,270 @@
+/* =========================================================
+   Göteborgsvarvet – njuko registration theme
+   Based on goteborgsvarvet.se/en (December 2026)
+
+   Brand
+   - Blue (primary)       #134F97
+   - Blue (hover/dark)    #0E3D75
+   - Orange (accent)      #FF8F1C
+   - Red (alerts)         #E4002B
+   - Berry (secondary)    #AB1C46
+   - Warm background      #F6F4F2
+   - Text                 #333333
+
+   Font: the site uses Sofia Pro (Adobe Fonts, licensed to
+   their domain). Figtree is a free, close match. If the
+   organiser has their own Adobe Fonts kit that allows
+   in.njuko.com, swap the @import for their kit and put
+   "sofia-pro" first in --gv-font.
+   ========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --gv-blue: #134F97;
+  --gv-blue-dark: #0E3D75;
+  --gv-blue-light: #E7EEF7;
+  --gv-orange: #FF8F1C;
+  --gv-red: #E4002B;
+  --gv-berry: #AB1C46;
+  --gv-bg: #F6F4F2;
+  --gv-text: #333333;
+  --gv-muted: #6E6259;
+  --gv-border: #DDDDDD;
+  --gv-radius: 3px;
+  --gv-font: "Figtree", "sofia-pro", Arial, sans-serif;
+}
+
+/* ---------- Page & typography ---------- */
+body,
+#basic-theme {
+  background-color: var(--gv-bg) !important;
+  color: var(--gv-text);
+  font-family: var(--gv-font) !important;
+}
+
+#basic-theme,
+#basic-theme .mat-typography,
+#basic-theme .mat-card,
+#basic-theme .mat-form-field,
+#basic-theme .mat-select,
+#basic-theme .mat-option,
+#basic-theme .mat-checkbox,
+#basic-theme .mat-radio-button,
+#basic-theme .mat-step-label,
+#basic-theme button,
+#basic-theme input,
+#basic-theme textarea {
+  font-family: var(--gv-font) !important;
+}
+
+#basic-theme h1,
+#basic-theme h2,
+#basic-theme h3,
+#basic-theme h4 {
+  color: var(--gv-blue);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+#basic-theme .custom-step h2 {
+  color: var(--gv-blue);
+  font-weight: 700;
+  text-transform: none;
+  font-size: 1.4em;
+}
+
+#basic-theme a {
+  color: var(--gv-blue);
+}
+
+#basic-theme a:hover {
+  color: var(--gv-blue-dark);
+}
+
+/* ---------- Header / toolbar ---------- */
+#basic-theme .mat-toolbar,
+#basic-theme .mat-toolbar.mat-primary {
+  background-color: var(--gv-blue) !important;
+  color: #fff !important;
+}
+
+/* ---------- Cards / form panels ---------- */
+#basic-theme .mat-card,
+#basic-theme .custom-step {
+  background: #fff;
+  border-radius: var(--gv-radius);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+#basic-theme .mat-expansion-panel {
+  border-radius: var(--gv-radius) !important;
+}
+
+/* ---------- Buttons ---------- */
+#basic-theme .mat-raised-button.mat-primary,
+#basic-theme .mat-flat-button.mat-primary,
+#basic-theme .mat-raised-button.mat-accent,
+#basic-theme .mat-flat-button.mat-accent {
+  background-color: var(--gv-blue) !important;
+  color: #fff !important;
+  border-radius: var(--gv-radius) !important;
+  font-weight: 600;
+  padding: 4px 28px;
+  box-shadow: none !important;
+  transition: background-color 0.2s ease;
+}
+
+#basic-theme .mat-raised-button.mat-primary:hover,
+#basic-theme .mat-flat-button.mat-primary:hover,
+#basic-theme .mat-raised-button.mat-accent:hover,
+#basic-theme .mat-flat-button.mat-accent:hover {
+  background-color: var(--gv-blue-dark) !important;
+}
+
+#basic-theme .mat-stroked-button,
+#basic-theme .mat-stroked-button.mat-primary {
+  border: 1px solid var(--gv-blue) !important;
+  color: var(--gv-blue) !important;
+  border-radius: var(--gv-radius) !important;
+  font-weight: 600;
+}
+
+#basic-theme .mat-button.mat-primary,
+#basic-theme .mat-icon-button.mat-primary {
+  color: var(--gv-blue) !important;
+}
+
+#basic-theme .mat-button-disabled,
+#basic-theme .mat-raised-button[disabled],
+#basic-theme .mat-flat-button[disabled] {
+  background-color: #CCCCCC !important;
+  color: #666 !important;
+}
+
+/* ---------- Stepper ---------- */
+#basic-theme .mat-step-header .mat-step-icon {
+  background-color: #BBBBBB;
+}
+
+#basic-theme .mat-step-header .mat-step-icon-selected,
+#basic-theme .mat-step-header .mat-step-icon-state-edit {
+  background-color: var(--gv-blue) !important;
+  color: #fff !important;
+}
+
+#basic-theme .mat-step-header .mat-step-icon-state-done {
+  background-color: var(--gv-orange) !important;
+  color: #fff !important;
+}
+
+#basic-theme .mat-step-header .mat-step-label-selected {
+  color: var(--gv-blue) !important;
+  font-weight: 700;
+}
+
+/* ---------- Form fields ---------- */
+#basic-theme .mat-form-field-appearance-outline .mat-form-field-outline {
+  color: var(--gv-border);
+}
+
+#basic-theme .mat-form-field-appearance-outline.mat-focused .mat-form-field-outline-thick,
+#basic-theme .mat-form-field.mat-focused .mat-form-field-ripple {
+  color: var(--gv-blue) !important;
+  background-color: var(--gv-blue);
+}
+
+#basic-theme .mat-form-field-appearance-outline.mat-focused .mat-form-field-outline-thick {
+  background-color: transparent;
+}
+
+#basic-theme .mat-form-field.mat-focused .mat-form-field-label,
+#basic-theme .mat-focused .mat-select-arrow {
+  color: var(--gv-blue) !important;
+}
+
+#basic-theme .mat-form-field-invalid .mat-form-field-label,
+#basic-theme .mat-form-field-invalid .mat-form-field-ripple,
+#basic-theme .mat-error {
+  color: var(--gv-red) !important;
+}
+
+#basic-theme .mat-form-field-appearance-outline.mat-form-field-invalid .mat-form-field-outline-thick {
+  color: var(--gv-red) !important;
+}
+
+#basic-theme .mat-option.mat-selected:not(.mat-option-disabled) {
+  color: var(--gv-blue) !important;
+}
+
+/* ---------- Checkboxes, radios, toggles ---------- */
+#basic-theme .mat-checkbox-checked .mat-checkbox-background,
+#basic-theme .mat-checkbox-indeterminate .mat-checkbox-background {
+  background-color: var(--gv-blue) !important;
+}
+
+#basic-theme .mat-radio-button.mat-radio-checked .mat-radio-outer-circle {
+  border-color: var(--gv-blue) !important;
+}
+
+#basic-theme .mat-radio-button .mat-radio-inner-circle {
+  background-color: var(--gv-blue) !important;
+}
+
+#basic-theme .mat-slide-toggle.mat-checked .mat-slide-toggle-thumb {
+  background-color: var(--gv-blue) !important;
+}
+
+#basic-theme .mat-slide-toggle.mat-checked .mat-slide-toggle-bar {
+  background-color: rgba(19, 79, 151, 0.45) !important;
+}
+
+/* ---------- Tabs, progress, calendar ---------- */
+#basic-theme .mat-ink-bar {
+  background-color: var(--gv-orange) !important;
+}
+
+#basic-theme .mat-progress-bar-fill::after {
+  background-color: var(--gv-blue) !important;
+}
+
+#basic-theme .mat-calendar-body-selected {
+  background-color: var(--gv-blue) !important;
+  color: #fff !important;
+}
+
+/* ---------- Information boxes for content fields ----------
+   Use in a content field, e.g.
+   <div class="gv-info">Your text here</div>
+   <div class="gv-info gv-info--alert">Important notice</div>
+   --------------------------------------------------------- */
+#basic-theme .gv-info {
+  background: var(--gv-blue-light);
+  border-left: 4px solid var(--gv-blue);
+  border-radius: var(--gv-radius);
+  padding: 14px 18px;
+  margin: 8px 0 16px;
+  color: var(--gv-text);
+  line-height: 1.5;
+}
+
+#basic-theme .gv-info--accent {
+  background: #FFF4E8;
+  border-left-color: var(--gv-orange);
+}
+
+#basic-theme .gv-info--alert {
+  background: #FDECEF;
+  border-left-color: var(--gv-red);
+}
+
+#basic-theme .gv-heading {
+  background: var(--gv-blue);
+  color: #fff !important;
+  border-radius: var(--gv-radius);
+  padding: 10px 18px;
+  margin: 16px 0 12px;
+  font-weight: 700;
+  font-size: 18px;
+  border-bottom: 3px solid var(--gv-orange);
+}
